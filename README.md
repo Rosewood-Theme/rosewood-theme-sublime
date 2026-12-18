@@ -8,7 +8,11 @@ All 6 variants are ported: **Rosewood**, **Spruce**, **Mahogany** (dark),
 
 ## Install
 
-Not yet published to Package Control. For now, install manually:
+Via [Package Control](https://packagecontrol.io/): **Command Palette →
+Package Control: Install Package** → search for "Rosewood Theme" (submitted,
+pending review).
+
+Or install manually:
 
 ```sh
 # macOS
