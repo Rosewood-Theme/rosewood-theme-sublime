@@ -1,0 +1,102 @@
+{
+	"extends": "Default.sublime-theme",
+	"variables": {
+		// Controls default icon/chevron tint — white reads on a dark
+		// variant's background, black on a light variant's.
+		"base_tint": "$baseTint",
+
+		"ui_bg": "$surface",
+		"text_fg": "$text",
+		"link_fg": "$function",
+
+		"sidebar_bg": "$base",
+		"sidebar_row_selected": "$highlightMed",
+		"sidebar_heading": "$subtle",
+		"sidebar_heading_shadow": "transparent",
+		"sidebar_label": "$text",
+		"sidebar_label_selected": "$text",
+		"sidebar_label_ignored": "$muted",
+		"sidebar_scroll_bar_bg": "$overlay",
+		"sidebar_scroll_bar_puck_bg": "$muted",
+
+		"switch_project_bg": "$surface",
+		"panel_bg": "$surface",
+
+		"progress_bar_fg": "$function",
+
+		"dialog_bg": "$surface",
+		"dialog_button_bg": "$overlay",
+
+		"icon_button_highlight": "$highlightMed",
+
+		"tool_tip_bg": "$surface",
+		"tool_tip_fg": "$text",
+
+		// The stock theme derives tab-bar backgrounds by blending the active
+		// color scheme's own background toward white/black at a high
+		// opacity, which flattens a dark, low-saturation background like
+		// this project's toward a near-neutral gray. Setting the tab bar to
+		// plain $base instead — the same role the VS Code port uses for its
+		// title bar and status bar — keeps it a visibly tinted match for the
+		// editor and sidebar, rather than a washed-out blend.
+		"tabset_dark_tint_mod": "transparent",
+		"tabset_dark_bg": "$base",
+		"tabset_medium_dark_tint_mod": "transparent",
+		"tabset_medium_dark_bg": "$base",
+		"tabset_medium_tint_mod": "transparent",
+		"tabset_medium_bg": "$base",
+		"tabset_light_tint_mod": "transparent",
+		"tabset_light_bg": "$base",
+
+		"file_tab_angled_unselected_dark_tint": "transparent",
+		"file_tab_angled_unselected_medium_dark_tint": "transparent",
+		"file_tab_angled_unselected_medium_tint": "transparent",
+		"file_tab_angled_unselected_light_tint": "transparent",
+
+		// $muted for an inactive tab's title, same role as an inactive
+		// sidebar entry; $text once a tab is the active one.
+		"file_tab_angled_unselected_label_color": "$muted",
+		"file_tab_angled_unselected_label_shadow": "transparent",
+		"file_tab_angled_unselected_medium_label_color": "$muted",
+		"file_tab_angled_unselected_medium_label_shadow": "transparent",
+		"file_tab_angled_unselected_light_label_color": "$muted",
+		"file_tab_angled_unselected_light_label_shadow": "transparent",
+		"file_tab_unselected_label_color": "$muted",
+		"file_tab_unselected_light_label_color": "$muted",
+		"file_tab_selected_label_color": "$text",
+		"file_tab_selected_light_label_color": "$text",
+
+		"overlay_bg": "$surface",
+
+		"quick_panel_label_color": "$text",
+		"quick_panel_path_label_color": "$subtle",
+		"quick_panel_matched_label_color": "$function",
+		"quick_panel_matched_path_label_color": "$function",
+		"quick_panel_selected_row_bg": "$highlightMed",
+		"quick_panel_selected_label_color": "$text",
+		"quick_panel_selected_path_label_color": "$subtle",
+		"quick_panel_link_color": "$function",
+
+		"status_bar_bg": "$base",
+		"status_bar_label_color": "$text",
+		"status_bar_icon_tint": "$subtle",
+		"status_bar_label_shadow": "transparent",
+
+		// Autocomplete popup "kind" icons (function/keyword/type/etc.) reuse
+		// the same roles their code-highlighting counterparts use.
+		"kind_function_color": "$function",
+		"kind_keyword_color": "$keyword",
+		"kind_markup_color": "$constant",
+		"kind_namespace_color": "$class",
+		"kind_navigation_color": "$subtle",
+		"kind_snippet_color": "$constant",
+		"kind_type_color": "$class",
+		"kind_variable_color": "$text"
+	},
+	"rules": [
+		{
+			"class": "title_bar",
+			"style": "$titleBarStyle"
+		}
+	]
+}
