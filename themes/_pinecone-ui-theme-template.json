@@ -68,6 +68,16 @@
 
 		"overlay_bg": "$surface",
 
+		// Sublime only exposes two minimap-viewport colors — one for
+		// "always show minimap viewport", one for the hover-to-reveal
+		// default — unlike VS Code's three (background/hover/active). The
+		// always-visible one is the idle state, so it takes the same
+		// translucent $highlightHigh the VS Code port uses for
+		// minimapSlider.background; the hide-until-hover one is only ever
+		// seen while already being looked at, so it takes the hover value.
+		"viewport_always_visible_color": "$highlightHigh/30",
+		"viewport_hide_show_color": "$highlightHigh/50",
+
 		"quick_panel_label_color": "$text",
 		"quick_panel_path_label_color": "$subtle",
 		"quick_panel_matched_label_color": "$function",

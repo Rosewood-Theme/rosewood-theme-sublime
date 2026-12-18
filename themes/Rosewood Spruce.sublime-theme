@@ -45,6 +45,8 @@
 		"file_tab_selected_label_color": "#fbeee3",
 		"file_tab_selected_light_label_color": "#fbeee3",
 		"overlay_bg": "#11322f",
+		"viewport_always_visible_color": "#396a664d",
+		"viewport_hide_show_color": "#396a6680",
 		"quick_panel_label_color": "#fbeee3",
 		"quick_panel_path_label_color": "#759e9b",
 		"quick_panel_matched_label_color": "#ff9c24",
