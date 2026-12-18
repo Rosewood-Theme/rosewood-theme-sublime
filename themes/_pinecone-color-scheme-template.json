@@ -1,0 +1,234 @@
+{
+	"author": "Rosewood Theme",
+	"globals": {
+		"background": "$base",
+		"foreground": "$text",
+		// An accent rather than plain text, so the caret stays easy to find
+		// against a background this dark/light.
+		"caret": "$function",
+		"invisibles": "$overlay",
+		"line_highlight": "$highlightLow",
+		"selection": "$highlightMed",
+		"selection_foreground": "$text",
+		"inactive_selection": "$highlightLow",
+		"guide": "$overlay",
+		"active_guide": "$muted",
+		"find_highlight": "$highlightHigh",
+		"find_highlight_foreground": "$base",
+		"brackets_foreground": "$highlightHigh",
+		"brackets_options": "underline",
+		"bracket_contents_foreground": "$highlightHigh",
+		"bracket_contents_options": "underline",
+		"tags_options": "stippled_underline",
+		"shadow": "$shadow",
+		"misspelling": "$error"
+	},
+	"rules": [
+		{
+			"name": "Comment",
+			"scope": "comment, punctuation.definition.comment",
+			"foreground": "$subtle/70",
+			"font_style": "italic"
+		},
+		{
+			"name": "Constant",
+			"scope": "constant",
+			"foreground": "$constant/80"
+		},
+		{
+			"name": "Number / language constant",
+			"scope": "constant.numeric, constant.language",
+			"foreground": "$constant"
+		},
+		{
+			"name": "Null-like constant",
+			"scope": "constant.language.null, constant.language.undefined, constant.language.none, constant.language.nil",
+			"foreground": "$constant/80"
+		},
+		{
+			"name": "Entity name",
+			"scope": "entity.name",
+			"foreground": "$function/80"
+		},
+		{
+			"name": "Function name / call",
+			"scope": "entity.name.function, support.function.magic, meta.function-call.generic",
+			"foreground": "$function"
+		},
+		{
+			"name": "Decorator / annotation",
+			"scope": "entity.name.function.decorator, storage.type.annotation, punctuation.definition.decorator, punctuation.definition.annotation",
+			"foreground": "$class"
+		},
+		{
+			"name": "Type / tag / namespace",
+			"scope": "entity.name.section, entity.name.tag, entity.name.namespace, entity.name.type",
+			"foreground": "$class"
+		},
+		{
+			"name": "Attribute name",
+			"scope": "entity.other.attribute-name",
+			"foreground": "$function",
+			"font_style": "italic"
+		},
+		{
+			"name": "Inherited class",
+			"scope": "entity.other.inherited-class",
+			"foreground": "$class"
+		},
+		{
+			"name": "Invalid",
+			"scope": "invalid",
+			"foreground": "$error"
+		},
+		{
+			"name": "Invalid deprecated",
+			"scope": "invalid.deprecated",
+			"foreground": "$subtle"
+		},
+		{
+			"name": "Keyword",
+			"scope": "keyword",
+			"foreground": "$keyword"
+		},
+		{
+			// A lighter tint of $class (class names) — `this`/`self` reads as
+			// "an instance of this class" rather than as a tint of $function
+			// or $text.
+			"name": "this / self",
+			"scope": "variable.language.this, variable.language.special.self",
+			"foreground": "$classLight",
+			"font_style": "italic"
+		},
+		{
+			// Deliberately plain $text, not a distinct tint — general
+			// property/method-receiver variables (`node` in `node.value`)
+			// read as ordinary variables, distinct from `this`/`self`.
+			"name": "Object variable / property",
+			"scope": "variable.other.object, variable.other.object.property",
+			"foreground": "$text",
+			"font_style": "normal"
+		},
+		{
+			"name": "Round / square braces",
+			"scope": "meta.brace.round, meta.brace.square",
+			"foreground": "$keywordDark"
+		},
+		{
+			"name": "Diff inserted",
+			"scope": "markup.inserted.diff",
+			"foreground": "$class"
+		},
+		{
+			"name": "Diff deleted",
+			"scope": "markup.deleted.diff",
+			"foreground": "$error"
+		},
+		{
+			"name": "Diff range",
+			"scope": "meta.diff.range",
+			"foreground": "$function"
+		},
+		{
+			"name": "Heading",
+			"scope": "markup.heading",
+			"font_style": "bold"
+		},
+		{
+			"name": "Bold (Markdown)",
+			"scope": "markup.bold.markdown",
+			"font_style": "bold"
+		},
+		{
+			"name": "Italic (Markdown)",
+			"scope": "markup.italic.markdown",
+			"font_style": "italic"
+		},
+		{
+			"name": "Tag / brace meta",
+			"scope": "meta.tag, meta.brace",
+			"foreground": "$text"
+		},
+		{
+			"name": "Import / export",
+			"scope": "meta.import, meta.export",
+			"foreground": "$keyword"
+		},
+		{
+			"name": "Vue directive",
+			"scope": "meta.directive.vue",
+			"foreground": "$function",
+			"font_style": "italic"
+		},
+		{
+			"name": "CSS property name",
+			"scope": "meta.property-name.css",
+			"foreground": "$class"
+		},
+		{
+			"name": "CSS property value",
+			"scope": "meta.property-value.css",
+			"foreground": "$constant"
+		},
+		{
+			"name": "HTML tag (other)",
+			"scope": "meta.tag.other.html",
+			"foreground": "$subtle"
+		},
+		{
+			"name": "Punctuation",
+			"scope": "punctuation",
+			"foreground": "$keywordDark"
+		},
+		{
+			"name": "String punctuation",
+			"scope": "punctuation.definition.string",
+			"foreground": "$constant"
+		},
+		{
+			"name": "Tag punctuation",
+			"scope": "punctuation.definition.tag",
+			"foreground": "$muted"
+		},
+		{
+			"name": "Storage",
+			"scope": "storage.type, storage.modifier",
+			"foreground": "$keyword"
+		},
+		{
+			"name": "String",
+			"scope": "string",
+			"foreground": "$constant"
+		},
+		{
+			"name": "Support",
+			"scope": "support",
+			"foreground": "$class"
+		},
+		{
+			"name": "Support constant",
+			"scope": "support.constant",
+			"foreground": "$constant"
+		},
+		{
+			"name": "Support function",
+			"scope": "support.function",
+			"foreground": "$keyword"
+		},
+		{
+			"name": "Support property",
+			"scope": "support.variable.property",
+			"foreground": "$text"
+		},
+		{
+			"name": "Variable",
+			"scope": "variable.other, variable.language, variable.function, variable.argument",
+			"foreground": "$text"
+		},
+		{
+			"name": "Parameter",
+			"scope": "variable.parameter",
+			"foreground": "$parameter"
+		}
+	]
+}
