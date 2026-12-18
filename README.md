@@ -6,6 +6,26 @@ color scheme built on one shared 14-role structure across all 6 variants.
 All 6 variants are ported: **Rosewood**, **Spruce**, **Mahogany** (dark),
 **Aspen**, **Birch**, **Maple** (light).
 
+## Variants
+
+**Rosewood**
+![Rosewood variant](screenshots/rosewood.png)
+
+**Spruce**
+![Spruce variant](screenshots/spruce.png)
+
+**Mahogany**
+![Mahogany variant](screenshots/mahogany.png)
+
+**Aspen**
+![Aspen variant](screenshots/aspen.png)
+
+**Birch**
+![Birch variant](screenshots/birch.png)
+
+**Maple**
+![Maple variant](screenshots/maple.png)
+
 ## Install
 
 Via [Package Control](https://packagecontrol.io/): **Command Palette →
