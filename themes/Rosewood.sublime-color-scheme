@@ -2,7 +2,7 @@
 	"name": "Rosewood",
 	"author": "Rosewood Theme",
 	"globals": {
-		"background": "#120405",
+		"background": "#1b0608",
 		"foreground": "#fbeee3",
 		"caret": "#fdc9fc",
 		"invisibles": "#65151d",
@@ -13,7 +13,7 @@
 		"guide": "#65151d",
 		"active_guide": "#9f6c60",
 		"find_highlight": "#91303a",
-		"find_highlight_foreground": "#120405",
+		"find_highlight_foreground": "#1b0608",
 		"brackets_foreground": "#91303a",
 		"brackets_options": "underline",
 		"bracket_contents_foreground": "#91303a",

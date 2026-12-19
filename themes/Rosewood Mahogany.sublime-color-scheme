@@ -2,7 +2,7 @@
 	"name": "Rosewood Mahogany",
 	"author": "Rosewood Theme",
 	"globals": {
-		"background": "#120604",
+		"background": "#160805",
 		"foreground": "#fbeee3",
 		"caret": "#70a472",
 		"invisibles": "#914330",
@@ -13,7 +13,7 @@
 		"guide": "#914330",
 		"active_guide": "#9f6c60",
 		"find_highlight": "#694035",
-		"find_highlight_foreground": "#120604",
+		"find_highlight_foreground": "#160805",
 		"brackets_foreground": "#694035",
 		"brackets_options": "underline",
 		"bracket_contents_foreground": "#694035",

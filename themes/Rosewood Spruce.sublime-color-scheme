@@ -2,7 +2,7 @@
 	"name": "Rosewood Spruce",
 	"author": "Rosewood Theme",
 	"globals": {
-		"background": "#040d0c",
+		"background": "#051210",
 		"foreground": "#fbeee3",
 		"caret": "#ff9c24",
 		"invisibles": "#1d504c",
@@ -13,7 +13,7 @@
 		"guide": "#1d504c",
 		"active_guide": "#568f8b",
 		"find_highlight": "#396a66",
-		"find_highlight_foreground": "#040d0c",
+		"find_highlight_foreground": "#051210",
 		"brackets_foreground": "#396a66",
 		"brackets_options": "underline",
 		"bracket_contents_foreground": "#396a66",
