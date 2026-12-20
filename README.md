@@ -18,6 +18,22 @@ This theme uses **sparse strong color to highlight what is actually meaningful**
 
 Visit our [website](https://rosewoodtheme.com/) to read more about the rationale behind this palette, the full semantic color role structure, and a guide for porting it to another editor.
 
+## Package Contents
+
+This package installs 6 variants (Rosewood, Spruce, Mahogany, Aspen, Birch,
+Maple). Each variant is **two separate files**, selected independently in
+Sublime Text's preferences:
+
+- a **`.sublime-color-scheme`** — editor text only (syntax highlighting),
+  selected via **Preferences → Color Scheme**;
+- a **`.sublime-theme`** — window chrome only (title bar, tabs, status bar,
+  sidebar), selected via **Preferences → Theme**.
+
+Each variant's color scheme and theme share a name (e.g. both named
+"Rosewood Spruce") and the same underlying palette, but Sublime Text treats
+them as unrelated settings — nothing stops you from pairing a color scheme
+from one variant with a theme from another.
+
 ## Variants
 
 **Rosewood**
