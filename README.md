@@ -57,8 +57,7 @@ from one variant with a theme from another.
 ## Install
 
 Via [Package Control](https://packagecontrol.io/): **Command Palette →
-Package Control: Install Package** → search for "Rosewood Theme" (submitted,
-pending review).
+Package Control: Install Package** → search for "Rosewood Theme".
 
 Or install manually:
 
