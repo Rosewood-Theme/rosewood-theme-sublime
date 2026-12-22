@@ -21,13 +21,17 @@ Visit our [website](https://rosewoodtheme.com/) to read more about the rationale
 ## Package Contents
 
 This package installs 6 variants (Rosewood, Spruce, Mahogany, Aspen, Birch,
-Maple). Each variant is **two separate files**, selected independently in
-Sublime Text's preferences:
+Maple). Each variant is **two separate files**, selected independently via
+Sublime Text's settings:
 
 - a **`.sublime-color-scheme`** — editor text only (syntax highlighting),
-  selected via **Preferences → Color Scheme**;
+  selected via **Select Color Scheme...**;
 - a **`.sublime-theme`** — window chrome only (title bar, tabs, status bar,
-  sidebar), selected via **Preferences → Theme**.
+  sidebar), selected via **Select Theme...**.
+
+(On macOS: **Sublime Text → Settings → Select Color Scheme.../Select
+Theme...**. On Linux/Windows: **Preferences → Select Color Scheme.../Select
+Theme...**.)
 
 Each variant's color scheme and theme share a name (e.g. both named
 "Rosewood Spruce") and the same underlying palette, but Sublime Text treats
@@ -69,10 +73,12 @@ ln -s "$(pwd)/themes" "$HOME/Library/Application Support/Sublime Text/Packages/R
 (On Linux this is `~/.config/sublime-text/Packages/`; on Windows,
 `%APPDATA%\Sublime Text\Packages\`.)
 
-Then in Sublime Text: **Preferences → Color Scheme...** and pick a variant
-(e.g. "Rosewood", "Rosewood Spruce", "Rosewood Aspen") for the editor text,
-and **Preferences → Theme...** and pick the matching one (e.g. "Rosewood")
-for the window chrome — title bar, tabs, status bar, and sidebar.
+Then in Sublime Text — on macOS: **Sublime Text → Settings → Select Color
+Scheme...**; on Linux/Windows: **Preferences → Select Color Scheme...** —
+and pick a variant (e.g. "Rosewood", "Rosewood Spruce", "Rosewood Aspen")
+for the editor text. Do the same via **Select Theme...** and pick the
+matching one (e.g. "Rosewood") for the window chrome — title bar, tabs,
+status bar, and sidebar.
 
 ## Developing
 
